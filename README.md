@@ -21,7 +21,7 @@ This project is a simple C program that prints a multiplication table and a righ
 
 Compile the program:
 
-gcc main.c -o main
+gcc main1.c -o main
 
 Run the program:
 
